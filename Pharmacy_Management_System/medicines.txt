@@ -1,0 +1,16 @@
+5
+Panadol Extra
+5
+20
+Vitamin C
+3.5
+15
+Amoxicillin 500mg
+8
+30
+Paracetamol
+2
+50
+Ibuprofen 400mg
+4
+25
